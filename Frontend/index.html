@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Registration Platform</title>
+    <meta name="description" content="A simple and elegant platform to register and track your complaints.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Register a Complaint</h1>
+            <p>Please provide the details below and we'll get back to you as soon as possible.</p>
+        </header>
+
+        <section class="form-card">
+            <form id="complaintForm">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="New York" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" name="mobile" placeholder="+1 234 567 890" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="complaint">Complaint Details</label>
+                    <textarea id="complaint" name="complaint" rows="4" placeholder="Describe your issue here..." required></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    <span class="btn-text">Submit Complaint</span>
+                    <span class="loader" hidden></span>
+                </button>
+            </form>
+            <div id="responseMessage" class="message-box" hidden></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
